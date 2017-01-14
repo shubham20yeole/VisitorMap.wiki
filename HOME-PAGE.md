@@ -5,7 +5,7 @@
 
 HOME PAGE: 
 
-![](https://github.com/shubham20yeole/image/blob/master/visitormap_home.PNG)
+![](https://github.com/shubham20yeole/image/blob/master/visitormap_home2.PNG)
 
 ![](https://github.com/shubham20yeole/image/blob/master/visitormap.PNG)
 
